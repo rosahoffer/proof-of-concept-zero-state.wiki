@@ -11,3 +11,6 @@
 **Zero State 3**
 
 ![zerostate-devoorhoede-3](https://github.com/rosahoffer/proof-of-concept-zero-state/assets/112861375/30fe82f7-e6b3-480d-ba6c-5b0b4979d9d5)
+
+## Digitale Uitwerking Zero States
+
