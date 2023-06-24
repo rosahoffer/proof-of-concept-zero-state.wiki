@@ -14,3 +14,17 @@
 
 ## Digitale Uitwerking Zero States
 
+**Zero State 1**
+
+<img width="700" alt="Schermafbeelding 2023-06-24 om 13 54 09" src="https://github.com/rosahoffer/proof-of-concept-zero-state/assets/112861375/53bbac61-ea49-41cd-b667-21e485cdca0a">
+
+**Zero State 2**
+
+<img width="700" alt="Schermafbeelding 2023-06-24 om 13 54 26" src="https://github.com/rosahoffer/proof-of-concept-zero-state/assets/112861375/2f42ee5f-0d3e-48cb-8c6a-f33697b2d5f8">
+
+
+**Zero State 3**
+
+<img width="700" alt="Schermafbeelding 2023-06-24 om 13 54 36" src="https://github.com/rosahoffer/proof-of-concept-zero-state/assets/112861375/7bfc19f9-cb3d-4839-b34c-3fe395e835de">
+
+
